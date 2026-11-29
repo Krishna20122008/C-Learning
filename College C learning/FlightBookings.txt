@@ -1,0 +1,5 @@
+5001|Krishna Chourasia|Ahmedabad -> Delhi|Economy|22-12-2026|4800.00|1500.00|1
+5002|Aarav Sharma|Ahmedabad -> Mumbai|Business|12-12-2026|7000.00|1500.00|1
+5003|Priya Patel|Ahmedabad -> Bengaluru|Economy|20-12-2026|6200.00|1500.00|0
+5004|Rohan Verma|Ahmedabad -> Bengaluru|Business|25-12-2026|12000.00|0.00|0
+5005|Sarvesh Muley|Ahmedabad -> Mumbai|Business|15-12-2026|7000.00|0.00|1
